@@ -247,20 +247,29 @@ internal sealed class Installation
 
     private static void WarnIfShortcutBelongsToOtherApp(IEnumerable<string> paths)
     {
-        string previous = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "LMMS-Language");
         foreach (string path in paths.Where(File.Exists))
         {
             WithShortcut(path, link =>
             {
-                string target = (string)link.TargetPath;
-                string arguments = (string)link.Arguments;
-                if (String.Equals(target, Launcher, StringComparison.OrdinalIgnoreCase) ||
-                    target.StartsWith(previous + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase) ||
-                    arguments.IndexOf(Path.Combine(previous, "Start-LMMS-Chinese.vbs"), StringComparison.OrdinalIgnoreCase) >= 0)
+                string target = (string)link.TargetPath ?? "";
+                string arguments = (string)link.Arguments ?? "";
+                string binary = Path.GetFileName(target);
+                string directory = Path.GetFileName(Path.GetDirectoryName(target));
+                bool current = NameIs(binary, "LMMS-Chinese-Launcher.exe") &&
+                    NameIs(directory, "LMMS-Chinese-Patch") && arguments == "--launch";
+                bool previousExe = NameIs(binary, "Start-LMMS-Chinese.exe") && NameIs(directory, "LMMS-Language");
+                bool previousScript = NameIs(binary, "wscript.exe") &&
+                    arguments.IndexOf(@"\LMMS-Language\Start-LMMS-Chinese.vbs", StringComparison.OrdinalIgnoreCase) >= 0;
+                if (current || previousExe || previousScript)
                     return;
                 throw new IOException("已存在同名的快捷方式。为保留已有快捷方式，请先给它改名。\n" + path);
             });
         }
+    }
+
+    private static bool NameIs(string name, string expected)
+    {
+        return String.Equals(name, expected, StringComparison.OrdinalIgnoreCase);
     }
 
     private void WriteShortcut(string path)
