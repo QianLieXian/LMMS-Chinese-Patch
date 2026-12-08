@@ -1,0 +1,12965 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="zh_CN" sourcelanguage="en">
+<context>
+    <name>AboutDialog</name>
+    <message>
+        <source>About LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %1 (%2/%3, Qt %4, %5).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>About</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS - easy music production for everyone.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copyright © %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://lmms.io&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#33cc33;&quot;&gt;https://lmms.io&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Authors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Involved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Contributors ordered by number of commits:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Translation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current language not translated (or native English).
+If you&apos;re interested in translating LMMS in another language or want to improve existing translations, you&apos;re welcome to help us! Simply contact the maintainer!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>License</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AudioDeviceSetupWidget</name>
+    <message>
+        <source>[System Default]</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ALSA (Advanced Linux Sound Architecture)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dummy (no sound output)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>JACK (JACK Audio Connection Kit)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PortAudio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PulseAudio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SDL (Simple DirectMedia Layer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sndio</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>MidiSetupWidget</name>
+    <message>
+        <source>ALSA Raw-MIDI (Advanced Linux Sound Architecture)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ALSA-Sequencer (Advanced Linux Sound Architecture)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apple MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dummy (no MIDI support)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Jack-MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sndio MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>WinMM MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>PatchesDialog</name>
+    <message>
+        <source>Qsynth: Channel Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bank selector</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Program selector</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>PluginBrowser</name>
+    <message>
+        <source>no description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A native amplifier plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Simple sampler with various settings for using samples (e.g. drums) in an instrument-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Boost your bass the fast and simple way</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>An oversampling bitcrusher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Customizable wavetable synthesizer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Carla Patchbay Instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Carla Rack Instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A dynamic range compressor.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A 4-band Crossover Equalizer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A native delay plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>An all-pass filter allowing for extremely high orders.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A Dual filter plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for processing dynamics in a flexible way</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A native eq plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A native flanger plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Emulation of GameBoy (TM) APU</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A frequency shifter (not a pitch shifter) and barberpole phaser plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Player for GIG files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Granular pitch shifter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter for importing Hydrogen files into LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Versatile drum synthesizer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>List installed LADSPA plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for using arbitrary LADSPA-effects inside LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Incomplete monophonic imitation TB-303</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upwards/downwards multiband compression plugin powered by the eldritch elder god LOMMUS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for using arbitrary LV2-effects inside LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for using arbitrary LV2 instruments inside LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter for exporting MIDI files from LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter for importing MIDI files into LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Monstrous 3-oscillator synth with modulation matrix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A multitap echo delay plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A NES-like synthesizer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2-operator FM Synth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Additive Synthesizer for organ-like sounds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oscilloscope plugin to display the incoming audio waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GUS-compatible patch instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Plugin for controlling knobs with sound peaks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb algorithm by Sean Costello</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Player for SoundFont files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS port of sfxr</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Emulation of the MOS6581 and MOS8580 SID.
+This chip was used in the Commodore 64 computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A 2-band distortion and slew rate limiter plugin.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Basic Slicer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A graphical spectrum analyzer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Plugin for enhancing stereo separation of a stereo input file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Plugin for freely manipulating stereo output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tuneful things to bang on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tap to the beat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Three powerful oscillators you can modulate in several ways</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A stereo field visualizer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST-host for using VST(i)-plugins within LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrating string modeler</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for using arbitrary VST effects inside LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>4-oscillator modulatable wavetable synth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>plugin for waveshaping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mathematical expression parser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Embedded ZynAddSubFX</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>PluginFactory</name>
+    <message>
+        <source>Plugin not found.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS plugin %1 does not have a plugin descriptor named %2!</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>QGroupBox</name>
+    <message>
+        <source>Settings for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>QObject</name>
+    <message>
+        <source>LADSPA plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The project contains %1 LADSPA plugin(s) which might have not been restored correctly! Please check the project.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>URI: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maker: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Homepage: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>License: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>File: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>failed to load description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to load sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The sample may be corrupted or unsupported.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to load sample at path %1, the file may not exist, be corrupted, or is unsupported.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The sample size is invalid.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to load Base64 sample, invalid size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reload Plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show GUI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (unsupported)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>QWidget</name>
+    <message>
+        <source>&lt;b&gt;Name: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;File: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Author: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Copyright: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Channels: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 in, %2 out</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Real-time Dependency: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This plugin has a real-time dependency (e.g. listens to a MIDI device) so its output must not be cached or subject to significant latency.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Not Real-time Capable: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This plugin is not suitable for use in a &amp;lsquo;hard real-time&amp;rsquo; environment.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>File: </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AmplifierControls</name>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioFileProcessor</name>
+    <message>
+        <source>Amplify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start of sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End of sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stutter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interpolation mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sinc</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioJack</name>
+    <message>
+        <source>JACK client restarted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS was kicked by JACK for some reason. Therefore the JACK backend of LMMS has been restarted. You will have to make manual connections again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>JACK server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The JACK server seems to have been shutdown and starting a new instance failed. Therefore LMMS is unable to proceed. You should save your project and restart JACK and LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Client name</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioPulseAudio</name>
+    <message>
+        <source>Device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioSdl::setupWidget</name>
+    <message>
+        <source>Playback device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input device</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AudioSndio</name>
+    <message>
+        <source>Device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AutomatableModel</name>
+    <message>
+        <source>&amp;Reset (%1%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Copy value (%1%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Paste value (%1%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Paste value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove all linked controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Connected to %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Connected to controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit connection...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Connect to controller...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AutomationClip</name>
+    <message>
+        <source>Drag a control while pressing &lt;%1&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::AutomationTrack</name>
+    <message>
+        <source>Automation track</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::BassBoosterControls</name>
+    <message>
+        <source>Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ratio</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::BitInvader</name>
+    <message>
+        <source>Sample length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interpolation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Normalize</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::BitcrushControls</name>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo difference</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Levels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Depth enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Clip</name>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::CompressorControls</name>
+    <message>
+        <source>Threshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ratio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knee</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RMS Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak Mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input Balance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output Balance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Limiter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Balance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Makeup Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tilt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tilt Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Controller</name>
+    <message>
+        <source>Controller %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DelayControls</name>
+    <message>
+        <source>Delay samples</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DetuningHelper</name>
+    <message>
+        <source>Note detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DispersionControls</name>
+    <message>
+        <source>Amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DC Offset Removal</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DualFilterControls</name>
+    <message>
+        <source>Filter 1 enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter 1 type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Q/Resonance 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter 2 enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter 2 type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Q/Resonance 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hi-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band-pass csg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band-pass czpg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Notch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2x Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Low-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Band-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC High-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Low-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Band-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC High-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vocal Formant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2x Moog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Band-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV High-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Notch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fast Formant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tripole</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DummyEffect</name>
+    <message>
+        <source>NOT FOUND</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::DynProcControls</name>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Effect</name>
+    <message>
+        <source>Effect enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wet/Dry mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::EffectChain</name>
+    <message>
+        <source>Effects enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Engine</name>
+    <message>
+        <source>Generating wavetables</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Initializing data structures</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opening audio and midi devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Launching audio engine threads</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::EnvelopeAndLfoParameters</name>
+    <message>
+        <source>Env pre-delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env mod amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO pre-delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO mod amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO wave shape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency x 100</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate env amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::EqControls</name>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-shelf gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 1 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 2 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 3 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 4 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-shelf gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP res</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-shelf res</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 1 BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 2 BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 3 BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 4 BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-shelf res</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP res</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-shelf freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 1 freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 2 freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 3 freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 4 freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-shelf freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP freq</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-shelf active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 1 active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 2 active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 3 active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 4 active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-shelf active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP active</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP 12</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP 24</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP 48</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP 12</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP 24</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP 48</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-pass type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-pass type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Analyse IN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Analyse OUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::FlangerControls</name>
+    <message>
+        <source>Delay samples</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invert</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::FreeBoyInstrument</name>
+    <message>
+        <source>Sweep time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep rate shift amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume sweep direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Length of each step in sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shift Register width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right output level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left output level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treble</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bass</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::GigInstrument</name>
+    <message>
+        <source>Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::GranularPitchShifterControls</name>
+    <message>
+        <source>Pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spray</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Jitter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Twitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch Stereo Spread</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spray Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fade Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Minimum Allowed Latency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Prefilter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Density</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Glide</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ring Buffer Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>5 Seconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>10 Seconds (Size)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>40 Seconds (Size and Pitch)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>40 Seconds (Size and Spray and Jitter)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>120 Seconds (All of the above)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::InstrumentFunctionArpeggio</name>
+    <message>
+        <source>Arpeggio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Note repeats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cycle steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Skip rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Miss rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio gate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Up and down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Down and up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Free</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sort</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::InstrumentFunctionNoteStacking</name>
+    <message>
+        <source>octave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Major</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Majb5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>minb5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sus2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>sus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>aug</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>augsus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>tri</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>6sus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>6add9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m6add9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7sus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7#5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7b5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7#9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7#5#9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7#5b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7b5b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7add11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7add13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>7#11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj7b5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj7#5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj7#11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj7add13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m7b5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m7b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m7add11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m7add13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m-Maj7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m-Maj7add11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m-Maj7add13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9sus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>add9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9#5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9b5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9#11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>9b13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj9sus4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj9#5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj9#11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>madd9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m9b5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m9-Maj7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>11b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m-Maj11</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>13#9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>13b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>13b5b9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maj13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>m-Maj13</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Harmonic minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Melodic minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole tone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Diminished</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Major pentatonic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Minor pentatonic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Jap in sen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Major bebop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dominant bebop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arabic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enigmatic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Neopolitan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Neopolitan minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hungarian minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dorian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phrygian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lydian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mixolydian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Aeolian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Locrian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Minor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chromatic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Half-Whole Diminished</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>5</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phrygian dominant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Persian</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chords</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord range</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::InstrumentSoundShaping</name>
+    <message>
+        <source>Envelopes/LFOs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Q/Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hi-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band-pass csg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band-pass czpg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Notch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2x Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Low-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Band-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC High-pass 12 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Low-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC Band-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RC High-pass 24 dB/oct</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vocal Formant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2x Moog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Low-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Band-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV High-pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SV Notch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fast Formant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tripole</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::InstrumentTrack</name>
+    <message>
+        <source>unnamed_track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>First note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable/Disable MIDI CC</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CC Controller %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Default preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Keymap</name>
+    <message>
+        <source>empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::KickerInstrument</name>
+    <message>
+        <source>Start frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start distortion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End distortion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope slope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency slope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start from note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End to note</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::LOMMControls</name>
+    <message>
+        <source>Depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward Depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward Depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High/Mid Split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Low Split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable High/Mid Split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Mid/Low Split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable High Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Mid Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Low Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High Input Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid Input Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low Input Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High Output Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid Output Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low Output Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RMS Time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knee</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Balance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale output volume with Depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suppress upward compression for side band</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::LadspaControl</name>
+    <message>
+        <source>Link channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::LadspaEffect</name>
+    <message>
+        <source>Unknown LADSPA plugin %1 requested.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Lb302Synth</name>
+    <message>
+        <source>VCF Cutoff Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VCF Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VCF Envelope Mod</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VCF Envelope Decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Distortion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slide Decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slide</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Accent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dead</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>24dB/oct Filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::LfoController</name>
+    <message>
+        <source>LFO Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oscillator speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oscillator amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oscillator phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oscillator waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency Multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MalletsInstrument</name>
+    <message>
+        <source>Hardness</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stick mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crossfade</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ADSR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pressure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Motion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bowed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spread</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Randomness</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Marimba</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibraphone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Agogo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wood 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reso</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wood 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Beats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Two fixed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clump</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tubular bells</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Uniform bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tuned bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Glass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tibetan bowl</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MeterModel</name>
+    <message>
+        <source>Numerator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Denominator</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Microtuner</name>
+    <message>
+        <source>Microtuner</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Microtuner on / off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Selected scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Selected keyboard mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MidiController</name>
+    <message>
+        <source>MIDI Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>unnamed_midi_controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MidiImport</name>
+    <message>
+        <source>Setup incomplete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You have not set up a default soundfont in the settings dialog (Edit-&gt;Settings). Therefore no sound will be played back after importing this MIDI file. You should download a General MIDI soundfont, specify it in settings dialog and try again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You did not compile LMMS with support for SoundFont2 player, which is used to add default sound to imported MIDI files. Therefore no sound will be played back after importing this MIDI file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI Time Signature Numerator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI Time Signature Denominator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Numerator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Denominator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Track</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MidiJack</name>
+    <message>
+        <source>JACK server down</source>
+        <extracomment>When JACK(JACK Audio Connection Kit) disconnects, it will show the following message (title)</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The JACK server seems to be shut down.</source>
+        <extracomment>When JACK(JACK Audio Connection Kit) disconnects, it will show the following message (dialog message)</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MidiPort</name>
+    <message>
+        <source>Input channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fixed input velocity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fixed output velocity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fixed output note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output MIDI program</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base velocity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Receive MIDI-events</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send MIDI-events</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Mixer</name>
+    <message>
+        <source>Master</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MixerChannelLcdModel</name>
+    <message>
+        <source>Mixer channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MixerRoute</name>
+    <message>
+        <source>Amount to send from channel %1 to channel %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::MonstroInstrument</name>
+    <message>
+        <source>Osc 1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 fine detune left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 fine detune right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 stereo phase offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 pulse width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 sync send on rise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 sync send on fall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 fine detune left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 fine detune right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 stereo phase offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 sync hard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 sync reverse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 Stereo phase offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 sub-oscillator mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 waveform 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 waveform 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 sync hard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 Sync reverse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 1 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 1 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 1 rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 1 phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 2 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 2 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 2 rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO 2 phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 pre-delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 1 slope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 pre-delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env 2 slope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2+3 modulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Selected view</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Vol env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Vol env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Vol LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Vol LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Vol env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Vol env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Vol LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Vol LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Vol env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Vol env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Vol LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Vol LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Phs env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Phs env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Phs LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Phs LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Phs env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Phs env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Phs LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Phs LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Phs env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Phs env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Phs LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Phs LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Pit env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Pit env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Pit LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - Pit LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Pit env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Pit env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Pit LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 2 - Pit LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Pit env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Pit env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Pit LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Pit LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - PW env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - PW env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - PW LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 1 - PW LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Sub env 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Sub env 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Sub LFO 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc 3 - Sub LFO 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited Ramp wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited Moog saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Soft square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Absolute sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exponential wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Digital Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Digital Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Digital Ramp wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Digital Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Digital Moog saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ramp wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Abs. sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Random smooth</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::NesInstrument</name>
+    <message>
+        <source>Channel 1 enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 envelope enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 envelope loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 envelope length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 sweep enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 sweep amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 sweep rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 envelope enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 envelope loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 envelope length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 sweep enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 sweep amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 sweep rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 envelope enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 envelope loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 envelope length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 noise mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 frequency mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 noise frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 noise frequency sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 quantize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::OpulenzInstrument</name>
+    <message>
+        <source>Patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 level scaling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 frequency multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 key scaling rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 percussive envelope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 tremolo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 vibrato</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 1 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 level scaling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 frequency multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 key scaling rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 percussive envelope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 tremolo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 vibrato</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Op 2 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FM</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tremolo depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::OrganicInstrument</name>
+    <message>
+        <source>Distortion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::OscillatorObject</name>
+    <message>
+        <source>Osc %1 waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 harmonic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 stereo detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 coarse detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 fine detuning left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 fine detuning right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 phase-offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 stereo phase-detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 wave shape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation type %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::OscilloscopeControls</name>
+    <message>
+        <source>Amplitude</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::PatternTrack</name>
+    <message>
+        <source>Pattern %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clone of %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::PeakController</name>
+    <message>
+        <source>Peak Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak Controller Bug</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Due to a bug in older version of LMMS, the peak controllers may not be connect properly. Please ensure that peak controllers are connected properly and re-save this file. Sorry for any inconvenience caused.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::PeakControllerEffectControls</name>
+    <message>
+        <source>Base value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Absolute value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount multiplicator</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Plugin</name>
+    <message>
+        <source>Plugin not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The plugin &quot;%1&quot; wasn&apos;t found or could not be loaded!
+Reason: &quot;%2&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error while loading plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to load plugin &quot;%1&quot;!</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::ProjectRenderer</name>
+    <message>
+        <source>WAV (*.wav)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FLAC (*.flac)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OGG (*.ogg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MP3 (*.mp3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::ReverbSCControls</name>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SaControls</name>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reference freeze</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Averaging</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logarithmic frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logarithmic amplitude</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amplitude range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT block size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT window type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak envelope resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spectrum display resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak decay multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Averaging weight</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall history size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall gamma correction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT window overlap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT zero padding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Full (auto)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audible</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mids</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Extended</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loud</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Silent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>(High time res.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>(High freq. res.)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rectangular (Off)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blackman-Harris (Default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hamming</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hanning</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SampleClip</name>
+    <message>
+        <source>Sample not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SampleTrack</name>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample track</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Scale</name>
+    <message>
+        <source>empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Sf2Instrument</name>
+    <message>
+        <source>Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb room size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb damping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverb level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chorus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chorus voices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chorus level</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chorus speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chorus depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A soundfont %1 could not be loaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SfxrInstrument</name>
+    <message>
+        <source>Wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SidInstrument</name>
+    <message>
+        <source>Cutoff frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice 3 off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chip model</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SlewDistortionControls</name>
+    <message>
+        <source>Type 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drive 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drive 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Up 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Up 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Down 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Down 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Warp 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Warp 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crush 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crush 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Out Vol 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Out Vol 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamics 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamics 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamic Slew 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamic Slew 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DC Offset Remover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiband</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Oversample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Link 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Link 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hard Clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tanh</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fast Soft Clip 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fast Soft Clip 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sinusoidal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Foldback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Full Rectify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Half Rectify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth Rectify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bitcrush</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::SlicerT</name>
+    <message>
+        <source>Note threshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FadeOut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original bpm</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slice snap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BPM sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to load sample: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample not found: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Song</name>
+    <message>
+        <source>Tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Aborting project load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project file contains local paths to plugins, which could be used to run malicious code.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t load project: Project file contains local paths to plugins.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS Error report</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (repeated %1 times)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The following errors occurred while loading: </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::StereoEnhancerControls</name>
+    <message>
+        <source>Width</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::StereoMatrixControls</name>
+    <message>
+        <source>Left to Left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left to Right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right to Left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right to Right</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Track</name>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::TrackContainer</name>
+    <message>
+        <source>Couldn&apos;t import file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t find a filter for importing file %1.
+You should convert this file into a format supported by LMMS using another software.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t open file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t open file %1 for reading.
+Please make sure you have read-permission to the file and the directory containing the file and try again!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading project...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please wait...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading cancelled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project loading was cancelled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading Track %1 (%2/Total %3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Importing MIDI-file...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::TripleOscillator</name>
+    <message>
+        <source>Sample not found</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::VecControls</name>
+    <message>
+        <source>Logarithmic scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lines rendering</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::VestigeInstrument</name>
+    <message>
+        <source>Loading plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please wait while loading the VST plugin...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Vibed</name>
+    <message>
+        <source>String %1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1 stiffness</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick %1 position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pickup %1 position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1 panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1 detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1 fuzziness</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1 length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Impulse %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::VoiceObject</name>
+    <message>
+        <source>Voice %1 pulse width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 coarse detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 wave shape</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 ring modulate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice %1 test</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::VstPlugin</name>
+    <message>
+        <source>The VST plugin %1 could not be loaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST Plugin Preset (*.fxp *.fxb)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>: default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>.fxp</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>.FXP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>.FXB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>.fxb</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please wait while loading VST plugin...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::WatsynInstrument</name>
+    <message>
+        <source>Volume A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq. multiplier A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq. multiplier A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq. multiplier B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq. multiplier B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left detune A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left detune A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left detune B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left detune B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right detune A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right detune A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right detune B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right detune B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix envelope amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix envelope attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix envelope hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix envelope decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A1-B2 Crosstalk</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A2-A1 modulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>B2-B1 modulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Selected graph</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::WaveShaperControls</name>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::Xpressive</name>
+    <message>
+        <source>Selected graph</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>W1 smoothing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>W2 smoothing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>W3 smoothing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rel trans</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::ZynAddSubFxInstrument</name>
+    <message>
+        <source>Portamento</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandwidth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FM gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance center frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance bandwidth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Forward MIDI control change events</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::graphModel</name>
+    <message>
+        <source>Graph</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AmplifierControlDialog</name>
+    <message>
+        <source>VOL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LEFT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RIGHT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AudioAlsaSetupWidget</name>
+    <message>
+        <source>Device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AudioFileProcessorView</name>
+    <message>
+        <source>Open sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Disable loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable ping-pong loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Continue sample playback across notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amplify:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start point:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End point:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback point:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AudioFileProcessorWaveView</name>
+    <message>
+        <source>Sample length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AudioPortAudioSetupWidget</name>
+    <message>
+        <source>Input device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Backend</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AudioPortAudioSetupWidget::DeviceSelectorWidget</name>
+    <message>
+        <source>Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AutomatableSlider</name>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AutomationClipView</name>
+    <message>
+        <source>Open in Automation editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set/clear record</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flip Vertically (Visible)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flip Horizontally (Visible)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 Connections</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Disconnect &quot;%1&quot;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Model is already connected to this clip.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AutomationEditor</name>
+    <message>
+        <source>Edit Value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New outValue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New inValue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Double-click on an automation clip in Song Editor to open it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::AutomationEditorWindow</name>
+    <message>
+        <source>Play/pause current clip (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop playing of current clip (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw mode (Shift+D)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Erase mode (Shift+E)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw outValues mode (Shift+C)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit tangents mode (Shift+T)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flip vertically</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Flip horizontally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interpolation controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Discrete progression</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Linear progression</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cubic Hermite progression</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tension value for spline</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tension: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Horizontal zooming</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vertical zooming</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantization controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantization</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear ghost notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automation Editor - no clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automation Editor - %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Model is already connected to this clip.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::BassBoosterControlDialog</name>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RATIO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ratio:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::BitInvaderView</name>
+    <message>
+        <source>Sample length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw your own waveform here by dragging your mouse on this graph.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User-defined wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interpolation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Normalize</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::BitcrushControlDialog</name>
+    <message>
+        <source>IN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>NOISE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input noise:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CLIP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output clip:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable sample-rate crushing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Depth enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable bit-depth crushing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample rate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>STEREO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo difference:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>QUANT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Levels:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::CPULoadWidget</name>
+    <message>
+        <source>DSP total: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - Notes and setup: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - Instruments: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - Effects: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - Mixing: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::CarlaInstrumentView</name>
+    <message>
+        <source>Show GUI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here to show or hide the graphical user interface (GUI) of Carla.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Params</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Available from Carla version 2.1 and up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::CarlaParamsView</name>
+    <message>
+        <source>Search..</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear filter text</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Only show knobs with a connection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - Parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ClipView</name>
+    <message>
+        <source>Current position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Current length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1:%2 (%3:%4 to %5:%6)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Press &lt;%1&gt; and drag to make a copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized splitting.
+Press &lt;Shift&gt; for destructive splitting.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized splitting.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Press &lt;%1&gt; or &lt;Alt&gt; for unquantized resizing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete (middle mousebutton)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delete selection (middle mousebutton)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cut selection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy selection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paste</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute/unmute (&lt;%1&gt; + middle click)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute/unmute selection (&lt;%1&gt; + middle click)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clip color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Disable auto-resize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable auto-resize</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::CompressorControlDialog</name>
+    <message>
+        <source>Threshold:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume at which the compression begins to take place</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ratio:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How far the compressor must turn the volume down after crossing the threshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed at which the compressor starts to compress the audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed at which the compressor ceases to compress the audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knee:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth out the gain reduction curve around the threshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Range:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum gain reduction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead Length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>How long the compressor has to react to the sidechain signal ahead of time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delay between attack and release stages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RMS Size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Size of the RMS buffer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input Balance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias the input audio to the left/right or mid/side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output Balance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias the output audio to the left/right or mid/side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Balance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias the sidechain signal to the left/right or mid/side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Link Blend:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blend between unlinked/maximum/average/minimum stereo linking modes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tilt Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias the sidechain signal to the low or high frequencies.  -6 db is lowpass, 6 db is highpass.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tilt Frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Center frequency of sidechain tilt filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Balance between wet and dry signals</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Attack:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automatically control attack value depending on crest factor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Release:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automatically control release value depending on crest factor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Root Mean Square</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use RMS of the input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use absolute value of the input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left/Right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress left and right audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress mid and side audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compressor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress the audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Limiter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set Ratio to infinity (is not guaranteed to limit audio volume)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unlinked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress each channel separately</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress based on the loudest channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Average</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress based on the averaged channel volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Minimum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress based on the quietest channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blend</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Blend between stereo linking modes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Makeup Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automatically change makeup gain depending on threshold, knee, and ratio settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Soft Clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Play the delta signal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use the compressor&apos;s output as the sidechain input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead Enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Lookahead, which introduces 20 milliseconds of latency</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ControllerConnectionDialog</name>
+    <message>
+        <source>Connection Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI CONTROLLER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CHANNEL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CONTROLLER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Detect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI-devices to receive MIDI-events from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>USER CONTROLLER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MAPPING FUNCTION</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cycle Detected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ControllerRackView</name>
+    <message>
+        <source>Controller Rack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Confirm Delete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Confirm delete? There are existing connection(s) associated with this controller. There is no way to undo.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ControllerView</name>
+    <message>
+        <source>Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rename controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter the new name for this controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Remove this controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Re&amp;name this controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::CrossoverEQControlDialog</name>
+    <message>
+        <source>Band 1/2 crossover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 2/3 crossover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 3/4 crossover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 1 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 2 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 3 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band 4 gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute band 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute band 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute band 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute band 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::DelayControlsDialog</name>
+    <message>
+        <source>DELAY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delay time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FDBK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RATE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>AMNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Out gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::DispersionControlDialog</name>
+    <message>
+        <source>AMOUNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of all-pass filters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RESO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>octaves</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FEED</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DC Offset Removal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DC</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove DC Offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::DualFilterControlDialog</name>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RESO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIX</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter 1 enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter 2 enabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable/disable filter 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable/disable filter 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::DynProcControlDialog</name>
+    <message>
+        <source>INPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OUTPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ATTACK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak attack time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RELEASE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak release time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset wavegraph</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth wavegraph</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase wavegraph amplitude by 1 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrease wavegraph amplitude by 1 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo mode: maximum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Process based on the maximum of both stereo channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo mode: average</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Process based on the average of both stereo channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo mode: unlinked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Process each stereo channel independently</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::Editor</name>
+    <message>
+        <source>Transport controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Play (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record while playing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Toggle Step Recording</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EffectRackView</name>
+    <message>
+        <source>EFFECTS CHAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add effect</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EffectSelectDialog</name>
+    <message>
+        <source>Add effect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Name: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Author: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&lt;b&gt;Description: &lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EffectView</name>
+    <message>
+        <source>On/Off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>W/D</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wet Level:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DECAY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Remove this plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Corrupted audio detected: muting affected channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EnvelopeAndLfoView</name>
+    <message>
+        <source>AMT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DEL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-delay:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ATT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HOLD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DEC</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SUST</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sustain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>REL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SPD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ x 100</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiply LFO frequency by 100</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MOD ENV AMOUNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Control envelope amount by this LFO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drag and drop a sample into this window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EnvelopeGraph</name>
+    <message>
+        <source>Scaling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Uses absolute spacings but switches to relative spacing if it&apos;s running out of space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Absolute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Provides enough potential space for each segment but does not scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Relative</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Always uses all of the available space to display the envelope graph</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EqControlsDialog</name>
+    <message>
+        <source>HP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-shelf</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-shelf</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandwidth: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> Octave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LP group</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>HP group</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::EqHandle</name>
+    <message>
+        <source>Reso: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BW: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq: </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ExportProjectDialog</name>
+    <message>
+        <source>Could not open file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not open file %1 for writing.
+Please make sure you have write permission to the file and the directory containing the file and try again!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>File format:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sampling rate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bit rate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bit depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compression level:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>File format settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export as loop (remove extra bar)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export between loop markers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Render looped section:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>16 Bit integer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>24 Bit integer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>32 Bit float</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mono</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Joint stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (Fastest, biggest)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (Slowest, smallest)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> time(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rendering: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::Fader</name>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume: %1 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>-inf</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FileBrowser</name>
+    <message>
+        <source>Browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Refresh list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User content</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Factory content</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hidden content</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FileBrowserTreeWidget</name>
+    <message>
+        <source>Finder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Explorer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>file manager</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove favorite file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add favorite file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send to active instrument-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Song Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pattern Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open in %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove favorite folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add favorite folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send to new AudioFileProcessor instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send to new instrument track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> (%2Enter)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send to new sample track (Shift + Enter)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send to new SlicerT instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please wait, loading sample for preview...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 does not appear to be a valid %2 file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>--- Factory files ---</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FileDialog</name>
+    <message>
+        <source>Open audio file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All audio files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FlangerControlsDialog</name>
+    <message>
+        <source>DELAY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Delay time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RATE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Period:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>AMNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PHASE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FDBK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>NOISE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invert</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FloatModelEditorBase</name>
+    <message>
+        <source>Set linear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set logarithmic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FreeBoyInstrumentView</name>
+    <message>
+        <source>Sweep time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep rate shift amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep rate shift amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern duty cycle:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square channel 1 volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square channel 1 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Length of each step in sweep:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Length of each step in sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square channel 2 volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square channel 2 volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern channel volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern channel volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise channel volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise channel volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SO1 volume (Right):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SO1 volume (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SO2 volume (Left):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SO2 volume (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treble:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treble</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bass:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume sweep direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shift register width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 to SO1 (Right)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 1 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 2 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 3 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel 4 to SO2 (Left)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wave pattern graph</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FrequencyShifterControlDialog</name>
+    <message>
+        <source>Frequency Shift</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Route: Send</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Route: Pass</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Route: Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset Shifter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset the shifter&apos;s oscillator phases to 0 (automatable)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset LFO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset the LFO phase to 0 (automatable)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open help window</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::FrequencyShifterHelpView</name>
+    <message>
+        <source>&lt;div style=&apos;text-align: center;&apos;&gt;&lt;b&gt;Frequency Shifter&lt;/b&gt;&lt;br&gt;&lt;br&gt;Plugin by Lost Robot&lt;br&gt;GUI by Haeleon&lt;br&gt;&lt;/div&gt;&lt;h3&gt;Overview:&lt;/h3&gt;Frequency Shifter is &lt;b&gt;not&lt;/b&gt; a pitch shifter.&lt;br&gt;&lt;br&gt;While &amp;quot;frequency&amp;quot; refers to Hz, &amp;quot;pitch&amp;quot; refers to octaves, semitones, cents, etc. &lt;br&gt;So, pitch shifting impacts all partials in the audio multiplicatively, while frequency shifting impacts it additively.&lt;br&gt;For example: If you have frequencies 100, 200, and 300 Hz, a pitch shift upward by 1.2x would result in 120, 240, and 360 Hz. Meanwhile, a frequency shift upward by 20 Hz would result in 120, 220, and 320 Hz.&lt;br&gt;Notice that a pitch shifter preserves the harmonic relationships between these frequencies, while frequency shifting destroys them entirely, resulting in an inharmonic timbre.&lt;br&gt;&lt;br&gt;A frequency shifter can also be used as a &amp;quot;barberpole phaser&amp;quot;. This is similar to other phasers, but unlike those, it can audibly move upward or downward infinitely, similar to a Shepard tone.&lt;br&gt;To achieve this, simply set the frequency shift amount to your desired phaser rate, and set the Mix to 50%. The resulting phase cancellation will filter the audio.&lt;br&gt;You may also achieve this by simply increasing the delay feedback, and keeping the delay length very low.&lt;br&gt;&lt;br&gt;This frequency shifter sports a unique &amp;quot;anti-reflect&amp;quot; algorithm which eliminates all frequencies aliasing through Nyquist and 0 Hz.&lt;br&gt;&lt;br&gt;This plugin may also be used as a ring modulator via the RING parameter. Ring modulation is the result of frequency shifting the audio upward and downward by the same amount in parallel.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Shifter:&lt;/h3&gt;&lt;b&gt;Mix&lt;/b&gt; - Blends between the wet and dry signals.&lt;br&gt;&lt;b&gt;Frequency Shift&lt;/b&gt; - The amount of frequency shifting, in Hz.&lt;br&gt;&lt;b&gt;Spread&lt;/b&gt; - Offsets the frequency shift amount in opposite directions for the left and right channels.&lt;br&gt;Even very small amounts will add a lot of stereo width to the signal.&lt;br&gt;&lt;b&gt;Phase&lt;/b&gt; - Gives you manual control over the phase of the frequency shifter&apos;s internal oscillators.&lt;br&gt;When using the frequency shifter as a barberpole phaser, it is recommended to set the frequency shift amount to 0 and automate this Phase parameter.&lt;br&gt;&lt;b&gt;Ring&lt;/b&gt; - Blends in ring modulation, instead of just frequency shifting.&lt;br&gt;&lt;b&gt;Harm&lt;/b&gt; - Distorts the frequency shifter&apos;s internal sine oscillators. This brings them much closer to a smoothed square shape.&lt;br&gt;&lt;b&gt;Tone&lt;/b&gt; - A basic 1-pole lowpass on the frequency shifter&apos;s output, helpful for taming harsh high frequencies.&lt;br&gt;&lt;b&gt;Glide&lt;/b&gt; - Lowpass filters any frequency shift and phase parameter movements, so they move slowly over time rather than snapping to their target value instantly.&lt;br&gt;&lt;b&gt;Reset&lt;/b&gt; - Instantly resets the phases of the frequency shifter&apos;s internal oscillators. This is automatable.&lt;br&gt;&lt;b&gt;Anti-reflect&lt;/b&gt; - Magic.&lt;br&gt;It removes all aliased frequencies through Nyquist and through 0 Hz. This is done via clean and CPU-efficient math tricks, not oversampling.&lt;br&gt;&lt;br&gt;&lt;h3&gt;LFO:&lt;/h3&gt;This modulates the frequency shift amount. Audio-rate modulation is fully supported.&lt;br&gt;&lt;br&gt;&lt;b&gt;Amount&lt;/b&gt; - The amplitude of the LFO.&lt;br&gt;&lt;b&gt;Rate&lt;/b&gt; - LFO rate, in Hz.&lt;br&gt;&lt;b&gt;Stereo Phase&lt;/b&gt; - Offsets the phase of the LFO&apos;s right channel, making things stereo.&lt;br&gt;&lt;b&gt;Reset&lt;/b&gt; - Instantly resets the phases of the LFO&apos;s oscillators. This is automatable.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Routing:&lt;/h3&gt;&lt;b&gt;Send&lt;/b&gt; - Sends the frequency shifter output into the delay.&lt;br&gt;&lt;b&gt;Pass&lt;/b&gt; - The audio input bypasses the frequency shifter, and is sent to both the delay and the output. The frequency shifter is now located inside of the delay line. Use this if you want the frequency shifter to only impact the echoes.&lt;br&gt;&lt;b&gt;Mute&lt;/b&gt; - Like &amp;quot;Pass&amp;quot; routing, except the input signal isn&apos;t sent to the output, so all you hear is the output from the delay line.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Delay:&lt;/h3&gt;&lt;b&gt;Length&lt;/b&gt; - Delay time in milliseconds.&lt;br&gt;&lt;b&gt;Fine&lt;/b&gt; - Identical to delay Length, but with a smaller knob range. This is helpful when using the feedback to cause comb filtering, giving you access to a unique phaser/flanger hybrid.&lt;br&gt;&lt;b&gt;Feedback&lt;/b&gt; - Feeds the output of the delay back into the input of the frequency shifter.&lt;br&gt;The delay&apos;s feedback path has very gentle saturation at high amplitudes, so the plugin can&apos;t break from high feedback values.&lt;br&gt;&lt;b&gt;Damping&lt;/b&gt; - A 1-pole lowpass filter in the feedback loop, so high frequencies fade out sooner than low frequencies.&lt;br&gt;&lt;b&gt;Glide&lt;/b&gt; - Lowpass filters any delay length changes, so they move slowly over time rather than snapping to their target value instantly.&lt;br&gt;&lt;b&gt;Help&lt;/b&gt; - Instantly spawns a kiwano in a randomized location on the planet. 30 second cooldown.&lt;br&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency Shifter Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::GigInstrumentView</name>
+    <message>
+        <source>Open GIG file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GIG Files (*.gig)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::GranularPitchShifterControlDialog</name>
+    <message>
+        <source>Grain Size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spray:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Jitter:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Twitch:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spray Stereo Spread:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grain Shape:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fade Length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Minimum Allowed Latency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Density:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Glide:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch Stereo Spread</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open help window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Prefilter</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::GuiApplication</name>
+    <message>
+        <source>Working directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The LMMS working directory %1 does not exist. Create it now? You can change the directory later via Edit -&gt; Settings.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing UI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing song editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing controller rack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing project notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing microtuner</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing pattern editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing piano roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing automation editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentFunctionArpeggioView</name>
+    <message>
+        <source>ARPEGGIO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RANGE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>REP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CYCLE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SKIP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MISS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TIME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GATE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio range:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>octave(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Note repeats:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>time(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cycle notes:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>note(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Skip rate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Miss rate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Arpeggio gate:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Direction:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mode:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentFunctionNoteStackingView</name>
+    <message>
+        <source>STACKING</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RANGE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord range:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>octave(s)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentMidiIOView</name>
+    <message>
+        <source>ENABLE MIDI INPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CHAN</source>
+        <extracomment>This string must be be short, its width must be less than * width of LCD spin-box of two digits</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VELOC</source>
+        <extracomment>This string must be be short, its width must be less than * width of LCD spin-box of three digits</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ENABLE MIDI OUTPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PROG</source>
+        <extracomment>This string must be be short, its width must be less than the * width of LCD spin-box of three digits</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>NOTE</source>
+        <extracomment>This string must be be short, its width must be less than * width of LCD spin-box of three digits</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI devices to receive MIDI events from</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI devices to send MIDI events to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VELOCITY MAPPING</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI VELOCITY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI notes at this velocity correspond to 100% note velocity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentSoundShapingView</name>
+    <message>
+        <source>TARGET</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VOLUME</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CUTOFF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RESO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FILTER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Q/RESO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Q/Resonance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelopes, LFOs and filters are not supported by the current instrument.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentTrackView</name>
+    <message>
+        <source>Mixer channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VOL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open/Close MIDI CC Rack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Corrupted audio detected: muting affected channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentTrackWindow</name>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute this instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo this instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VOL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>cents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PITCH</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch range (semitones)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RANGE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mixer channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CHAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save current instrument track settings in a preset file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SAVE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope, filter &amp; LFO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord stacking &amp; arpeggio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tuning and transposition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>XML preset file (*.xpf)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::InstrumentTuningView</name>
+    <message>
+        <source>GLOBAL TRANSPOSITION</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enables the use of global transposition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Microtuner is not available for MIDI-based instruments.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MICROTUNER</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Active scale:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit scales and keymaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Active keymap:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import note ranges from keymap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>When enabled, the first, last and base notes of this instrument will be overwritten with values specified by the selected keymap.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::KickerInstrumentView</name>
+    <message>
+        <source>Start frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency slope:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope slope:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Start distortion:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>End distortion:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LOMMControlDialog</name>
+    <message>
+        <source>Depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compression amount for all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack/release scaling for all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward Depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression amount for all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward Depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression amount for all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High/Mid Crossover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Low Crossover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High/mid band split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/low band split</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable High Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Mid Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable Low Band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High Input Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input volume for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid Input Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input volume for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low Input Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input volume for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High Output Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output volume for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid Output Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output volume for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low Output Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output volume for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression threshold for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression threshold for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Threshold Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression threshold for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression ratio for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression ratio for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Above Ratio Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Downward compression ratio for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression threshold for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression threshold for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Threshold Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression threshold for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio High</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression ratio for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio Mid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression ratio for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Below Ratio Low</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Upward compression ratio for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack High:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack time for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack Mid:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack time for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack Low:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack time for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release High:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release time for high band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release Mid:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release time for mid band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release Low:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release time for low band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RMS Time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RMS size for sidechain signal (set to 0 for Peak mode)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knee:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knee size for all compressors</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Range:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum gain increase for all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Balance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bias input volume towards one channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale output volume with Depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale output volume with Depth parameter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply same gain change to both channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto Time:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed up attack and release times when transients occur</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wet/Dry of all bands</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Feedback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use output as sidechain signal instead of input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mid/Side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress mid/side channels instead of left/right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suppress upward compression for side band</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lookahead length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear all parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaBrowserView</name>
+    <message>
+        <source>Available Effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unavailable Effects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Instruments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Analysis Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Don&apos;t know</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaControlDialog</name>
+    <message>
+        <source>Link Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaControlView</name>
+    <message>
+        <source>Link channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Value:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaDescription</name>
+    <message>
+        <source>Plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maker: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copyright: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Requires Real Time: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Real Time Capable: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>In Place Broken: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channels In: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channels Out: </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaMatrixControlDialog</name>
+    <message>
+        <source>Link Channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Link channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LadspaPortDialog</name>
+    <message>
+        <source>Ports</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Direction</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Min &lt; Default &lt; Max</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logarithmic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SR Dependent</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Control</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Toggled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Integer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Float</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::Lb302SynthView</name>
+    <message>
+        <source>Cutoff Freq:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Env Mod:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>303-es-que, 24dB/octave, 3 pole filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slide Decay:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DIST:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for a sawtooth wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for a triangle wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for a square wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rounded square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for a square wave with a rounded end.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for a moog-like wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click for a sine wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for an exponential wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for white noise.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for bandlimited sawtooth wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for bandlimited square wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for bandlimited triangle wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandlimited moog saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click here for bandlimited moog-like wave.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LcdFloatSpinBox</name>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LcdSpinBox</name>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LeftRightNav</name>
+    <message>
+        <source>Previous</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Previous (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Next (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LfoControllerDialog</name>
+    <message>
+        <source>LFO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BASE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>AMNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PHS</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase offset:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> degrees</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exponential wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User-defined shape.
+Double click to pick a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiply modulation frequency by 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiply modulation frequency by 100</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Divide modulation frequency by 100</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LfoGraph</name>
+    <message>
+        <source>%1 Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::LmmsStyle</name>
+    <message>
+        <source>Theme updated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS theme file %1 has been reloaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MainWindow</name>
+    <message>
+        <source>Configuration file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error while parsing configuration file at line %1:%2: %3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not open file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not open file %1 for writing.
+Please make sure you have write permission to the file and the directory containing the file and try again!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project recovery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>There is a recovery file present. It looks like the last session did not end properly or another instance of LMMS is already running. Do you want to recover the project of this session?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover the file. Please don&apos;t run multiple instances of LMMS when you do this.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Discard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Launch a default session and delete the restored files. This is not reversible.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing plugin browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preparing file browsers</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>My Projects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>My Samples</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>My Presets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>My Home</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Root Directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volumes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>My Computer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loading background picture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Open...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save &amp;As...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save as New &amp;Version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save as default template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>E&amp;xport...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export &amp;Tracks...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export &amp;MIDI...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Undo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Redo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scales and keymaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Online Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>About</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Create new project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Create new project from template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open existing project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recently opened projects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save current project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export current project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Metronome</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Song Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pattern Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Piano Roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automation Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show/hide controller rack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show/hide project notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to setup audio device for playback. Try adjusting your audio device settings (e.g. the sample rate), then restart LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Untitled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover session. Please save your work!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recovered project not saved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This project was recovered from the previous session. It is currently unsaved and will be lost if you don&apos;t save it. Do you want to save it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project not saved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The current project was modified since last saving. Do you want to save it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open Project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS (*.mmp *.mmpz)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS Project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS Project Template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save project template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Overwrite default template?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This will overwrite your current default template.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Help not available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Currently there&apos;s no help available in LMMS.
+Please visit http://lmms.sf.net/wiki for documentation on LMMS.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Controller Rack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project Notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Detach all subwindows</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attach all subwindows</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth scroll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable note labels in piano roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI File (*.mid)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>untitled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select file for project-export...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select directory for writing exported tracks...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project saved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The project %1 is now saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Project NOT saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The project %1 was not saved!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI sequences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hydrogen projects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All file types</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MalletsInstrumentView</name>
+    <message>
+        <source>Instrument</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spread</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spread:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Random:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Missing files</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Your Stk-installation seems to be incomplete. Please make sure the full Stk-package is installed!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hardness</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hardness:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Position:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato gain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stick mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stick mix:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulator:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crossfade</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crossfade:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO speed:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO depth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ADSR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ADSR:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pressure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pressure:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ManageVSTEffectView</name>
+    <message>
+        <source> - VST parameter control</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>    Close    </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ManageVestigeInstrumentView</name>
+    <message>
+        <source> - VST plugin control</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>    Close    </source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MeterDialog</name>
+    <message>
+        <source>Meter Numerator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Meter numerator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Meter Denominator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Meter denominator</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TIME SIG</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MicrotunerConfig</name>
+    <message>
+        <source>Selected scale slot</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Selected keymap slot</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>First key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Middle key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base note frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Microtuner Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale slot to edit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale description. Cannot start with &quot;!&quot; and cannot contain a newline character.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load scale definition from a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save scale definition to a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter intervals on separate lines. Numbers containing a decimal point are treated as cents.
+Other inputs are treated as integer ratios and must be in the form of &apos;a/b&apos; or &apos;a&apos;.
+Unity (0.0 cents or ratio 1/1) is always present as a hidden first value; do not enter it manually.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply scale changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify and apply changes made to the selected scale. To use the scale, select it in the settings of a supported instrument.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap slot to edit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap description. Cannot start with &quot;!&quot; and cannot contain a newline character.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load key mapping definition from a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save key mapping definition to a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter key mappings on separate lines. Each line assigns a scale degree to a MIDI key,
+starting with the middle key and continuing in sequence.
+The pattern repeats for keys outside of the explicit keymap range.
+Multiple keys can be mapped to the same scale degree.
+Enter &apos;x&apos; if you wish to leave the key disabled / not mapped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FIRST</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>First MIDI key that will be mapped</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LAST</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last MIDI key that will be mapped</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDDLE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>First line in the keymap refers to this MIDI key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BASE N.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base note frequency will be assigned to this MIDI key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BASE NOTE FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply keymap changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verify and apply changes made to the selected key mapping. To use the mapping, select it in the settings of a supported instrument.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale parsing error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale name cannot start with an exclamation mark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale name cannot contain a new-line character</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interval defined in cents cannot be converted to a number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Numerator of an interval defined as a ratio cannot be converted to a number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Denominator of an interval defined as a ratio cannot be converted to a number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interval defined as a ratio cannot be negative</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap parsing error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap name cannot start with an exclamation mark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap name cannot contain a new-line character</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale degree cannot be converted to a whole number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale degree cannot be negative</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invalid keymap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base key is not mapped to any scale degree. No sound will be produced as there is no way to assign reference frequency to any note.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scala scale definition (*.scl)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale load failure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to open selected file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open keymap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scala keymap definition (*.kbm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap load failure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale save failure</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unable to open selected file for writing.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save keymap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keymap save failure</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MidiCCRackView</name>
+    <message>
+        <source>MIDI CC Rack - %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI CC Knobs:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CC %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MidiClipView</name>
+    <message>
+        <source>Transpose</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Semitones to transpose by:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open in piano-roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set as ghost in piano-roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set as ghost in automation editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear all notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Merge Selection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear notes out of bounds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clone Steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MidiSetupWidget</name>
+    <message>
+        <source>Device</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MixerChannelLcdSpinBox</name>
+    <message>
+        <source>Assign to:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New Mixer Channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MixerChannelView</name>
+    <message>
+        <source>Channel send amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute this channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo this channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fader %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move &amp;right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rename &amp;channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>R&amp;emove channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove &amp;unused channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This Mixer Channel is being used.
+Are you sure you want to remove this channel?
+
+Warning: This operation can not be undone.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Confirm removal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Don&apos;t ask again</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MixerView</name>
+    <message>
+        <source>Mixer</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MonstroView</name>
+    <message>
+        <source>Operators view</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Matrix view</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> semitones</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fine tune left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> cents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fine tune right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo phase offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> deg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pulse width</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send sync on pulse rise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Send sync on pulse fall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hard sync oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse sync oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sub-osc mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hard sync oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse sync oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pre-delay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sustain</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix osc 2 with osc 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate amplitude of osc 3 by osc 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate frequency of osc 3 by osc 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate phase of osc 3 by osc 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::MultitapEchoControlDialog</name>
+    <message>
+        <source>Length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Step length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dry</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dry gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stages</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-pass stages:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Swap inputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Swap left and right input channels for reflections</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::NesInstrumentView</name>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Coarse detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable channel 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 1 loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable sweep 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sweep rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>12.5% Duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>25% Duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>50% Duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>75% Duty cycle</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable channel 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 2 loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable sweep 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable channel 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise Frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency sweep</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable channel 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 4</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable envelope 4 loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantize noise frequency when using note frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use note frequency for noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vibrato</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::OpulenzInstrumentView</name>
+    <message>
+        <source>Attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::OrganicInstrumentView</name>
+    <message>
+        <source>Distortion:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Randomise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 waveform:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 stereo detuning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>cents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 harmonic:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::Oscilloscope</name>
+    <message>
+        <source>Oscilloscope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click to enable</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::OscilloscopeControlDialog</name>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Window Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Offset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PatchesDialog</name>
+    <message>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bank</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 - Soundfont patches</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PatmanView</name>
+    <message>
+        <source>Open patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tune mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No file selected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open patch file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Patch-Files (*.pat)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PatternClipView</name>
+    <message>
+        <source>Open in Pattern Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change name</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PatternEditorWindow</name>
+    <message>
+        <source>Pattern Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Play/pause current pattern (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop playback of current pattern (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pattern selector</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Track and step actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New pattern</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clone pattern</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add sample-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add automation-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clone Steps</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PeakControllerDialog</name>
+    <message>
+        <source>PEAK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LFO Controller</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PeakControllerEffectControlDialog</name>
+    <message>
+        <source>BASE</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>AMNT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulation amount:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MULT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amount multiplicator:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ATCK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DCAY</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TRSH</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Treshold:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Absolute value</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PeakIndicator</name>
+    <message>
+        <source>-inf</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PianoRoll</name>
+    <message>
+        <source>Note Velocity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Note Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mark/unmark current semitone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mark/unmark all corresponding octave semitones</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mark current scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mark current chord</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unmark all</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select all notes on this key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Note lock</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw (Shift+Click)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No chord</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nudge</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Snap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Velocity: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning: %1% left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning: %1% right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning: center</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knife Tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click and drag over notes to cut along a line
+Hold Shift to automatically remove short ends</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Double-click on an instrument clip in Song Editor to open it here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch Bending</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Click and drag on a note or selection to edit its detuning curve
+Shift-click to open the note in Automation Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 and %2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PianoRollWindow</name>
+    <message>
+        <source>Play/pause current clip (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record notes from MIDI-device/channel-piano</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record notes from MIDI-device/channel-piano while playing song or pattern track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record notes from MIDI-device/channel-piano, one step at the time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop playing of current clip (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw mode (Shift+D)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Erase mode (Shift+E)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select mode (Shift+S)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pitch Bend mode (Shift+T)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantize positions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantize lengths</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>File actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy paste controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cut (%1+X)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy (%1+C)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paste (%1+V)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Timeline controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Glue</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knife</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Strum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fill</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cut overlaps</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Min length as last</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Max length as last</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse Notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom and note controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Horizontal zooming</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Vertical zooming</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quantization</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Note length</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chord</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Snap mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear ghost notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Piano-Roll - %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Piano-Roll - no clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>XML clip file (*.xpt *.xptz)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export only selected notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export clip success</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clip saved to %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import clip.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>You are about to import a clip, this will overwrite your current clip. Do you want to continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open clip</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import clip success</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Imported clip %1!</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PianoView</name>
+    <message>
+        <source>Base note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>First note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Last note</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PluginBrowser</name>
+    <message>
+        <source>Instrument Plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Instrument browser</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drag an instrument into either the Song Editor, the Pattern Editor or an existing instrument track.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::PluginDescWidget</name>
+    <message>
+        <source>Send to new instrument track</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ProjectNotes</name>
+    <message>
+        <source>Project Notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enter project notes here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit Actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Undo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+Z</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Redo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+Y</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+C</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cu&amp;t</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+X</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Paste</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+V</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Format Actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Bold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+B</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Italic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+I</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Underline</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+U</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+L</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>C&amp;enter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+E</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+R</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Justify</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1+J</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;Color...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::RecentProjectsMenu</name>
+    <message>
+        <source>&amp;Recently Opened Projects</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::RenameDialog</name>
+    <message>
+        <source>Rename...</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ReverbSCControlDialog</name>
+    <message>
+        <source>Input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Color:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SaControlsDialog</name>
+    <message>
+        <source>Pause</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pause data acquisition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reference freeze</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freeze current input as a reference / disable falloff in peak-hold mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display real-time spectrogram</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Averaging</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable exponential moving average</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stereo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display stereo channels separately</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Peak hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display envelope of peak values</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logarithmic frequency</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Switch between logarithmic and linear frequency scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Logarithmic amplitude</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Switch between logarithmic and linear amplitude scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Amplitude range</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT block size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FFT window type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Envelope res.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase envelope resolution for better details, decrease for better GUI performance.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum number of envelope points drawn per pixel:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Spectrum res.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase spectrum resolution for better details, decrease for better GUI performance.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximum number of spectrum points drawn per pixel:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Falloff factor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrease to make peaks fall faster.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiply buffered value by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Averaging weight</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrease to make averaging slower and smoother.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>New sample contributes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall height</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase to get slower scrolling, decrease to see fast transitions better. Warning: medium CPU usage.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of lines to keep:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Waterfall gamma</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrease to see very weak signals, increase to get better contrast.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gamma value:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Window overlap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase to prevent missing fast transitions arriving near FFT window edges. Warning: high CPU usage.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Number of times each sample is processed:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zero padding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase to get smoother-looking spectrum. Warning: high CPU usage.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Processing buffer is</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> steps larger than input block</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Advanced settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Access advanced settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SampleClipView</name>
+    <message>
+        <source>Double-click to open sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reverse sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set as ghost in automation editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change name</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SampleTrackView</name>
+    <message>
+        <source>Mixer channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VOL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Track volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Corrupted audio detected: muting affected channels</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SampleTrackWindow</name>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute this sample track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo this sample track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VOL</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mixer channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>CHAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SaveOptionsWidget</name>
+    <message>
+        <source>Discard MIDI connections</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save As Project Bundle (with resources)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SetupDialog</name>
+    <message>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Graphical user interface (GUI)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable tooltips</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable master oscilloscope by default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable all note labels in piano roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show fader ticks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use compact track buttons by default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable one instrument-track-window mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show sidebar on the right-hand side</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Let sample previews continue when mouse is released</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute automation tracks during solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show warning when deleting tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show warning when deleting a mixer channel that is in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attach and show when closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attach and hide when closed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Always detached</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Detached window behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dual-button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grab closest</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Handles</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop edit mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stepped (Scroll once the playhead goes out of view)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Continuous (Scroll constantly to keep the playhead in the center)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Default Autoscroll Mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projects</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compress project files by default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Create a backup file when saving a project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reopen last project on startup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Performance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Autosave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable autosave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow autosave while playing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User interface (UI) effects vs. performance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth scroll in song editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display playback cursor in AudioFileProcessor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST plugins embedding:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No embedding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Embed using Qt API</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Embed using native Win32 API</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Embed using XEmbed protocol</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keep plugin windows on top when not embedded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Keep effects running even without input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Audio interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample rate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sample rate: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Buffer size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset to default value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable mix sanitization</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Provides protection from any plugins or tracks that generate corrupted audio, but may negatively impact performance.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIDI interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Automatically assign MIDI controller to selected track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Behavior when recording</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto-quantize notes in Piano Roll</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If enabled, notes will be automatically quantized when recording them from a MIDI controller. If disabled, they are always recorded at the highest possible resolution.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Paths</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LMMS working directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST plugins directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LADSPA plugins directories</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SF2 directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Default SF2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>GIG directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Background artwork</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some changes require restarting.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>minutes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>minute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Autosave interval: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The currently selected value is not a power of 2 (32, 64, 128, 256). Some plugins may not be available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The currently selected value is less than or equal to 32. Some plugins may not be available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frames: %1
+Latency: %2 ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose the LMMS working directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your VST plugins directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your LADSPA plugins directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your SF2 directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your default SF2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your GIG directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your theme directory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose your background picture</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::Sf2InstrumentView</name>
+    <message>
+        <source>Open SoundFont file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose patch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply reverb (if supported)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Room size:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Damping:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Level:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply chorus (if supported)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voices:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Speed:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Depth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SoundFont Files (*.sf2 *.sf3)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SidInstrumentView</name>
+    <message>
+        <source>Volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cutoff frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>High-pass filter </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Band-pass filter </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Low-pass filter </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Voice 3 off </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MOS6581 SID </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MOS8580 SID </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decay:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sustain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pulse Width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Coarse:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pulse wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ring modulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Test</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pulse width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SideBarWidget</name>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SlewDistortionControlDialog</name>
+    <message>
+        <source>Slew Up 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Up 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Down 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Down 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Warp 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Warp 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crush 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crush 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Attack 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamics 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamics 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamic Slew 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dynamic Slew 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Link 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Slew Link 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DC Offset Removal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Multiband</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Split:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Disable Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>2x Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>4x Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>8x Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>16x Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>32x Oversampling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open help window</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SlewDistortionHelpView</name>
+    <message>
+        <source>&lt;div style=&apos;text-align: center;&apos;&gt;&lt;b&gt;Slew Distortion&lt;/b&gt;&lt;br&gt;&lt;br&gt;Plugin by Lost Robot&lt;br&gt;GUI by thismoon&lt;br&gt;&lt;/div&gt;&lt;h3&gt;Overview:&lt;/h3&gt;Slew Distortion is a multiband slew rate limiter and distortion effect.&lt;br&gt;&lt;br&gt;Slew rate limiting is something I accidentally invented while trying to make a lowpass filter for the first time.&lt;br&gt;In short, a slew rate limiter limits how quickly the waveform can move from one point to the next.&lt;br&gt;You&apos;ll hear that it has a similar quality to a lowpass filter, in that it does quieten the high frequencies by quite a bit.&lt;br&gt;However, the intensity of this effect depends heavily on the input signal, and with it comes a rather unique distortion of that signal.&lt;br&gt;&lt;br&gt;In this plugin, the slew rate limiting is followed by waveshaping distortion.&lt;br&gt;Every distortion type is a pure waveshaping function with no filters or delays of any kind involved.&lt;br&gt;These distortions will generate new harmonics at exact frequency multiples of the incoming audio.&lt;br&gt;&lt;br&gt;Because the plugin is multiband, you can apply these effects to different frequency ranges independently.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Distortion Types:&lt;/h3&gt;&lt;b&gt;Hard Clip&lt;/b&gt; - Aggressively clamps the audio signal to 0 dBFS.&lt;br&gt;This leaves the signal entirely untouched until it passes the clamping threshold, beyond which all content is clipped out entirely.&lt;br&gt;&lt;b&gt;Tanh&lt;/b&gt; - A very gentle sigmoid distortion.&lt;br&gt;This waveshape is mathematically smooth and continuous at all derivatives.&lt;br&gt;It can be pushed significantly harder than most other distortion shapes before it starts generating harsh high frequencies.&lt;br&gt;&lt;b&gt;Fast Soft Clip 1&lt;/b&gt; - A CPU-efficient soft clipping function.&lt;br&gt;&lt;b&gt;Fast Soft Clip 2&lt;/b&gt; - A CPU-efficient cubic soft clipping function.&lt;br&gt;&lt;b&gt;Sinusoidal&lt;/b&gt; - Incredibly smooth wavewrapping distortion.&lt;br&gt;Unlike all the previous distortion types, loud audio information is not entirely lost or clipped away, and is instead wrapped back down to lower values.&lt;br&gt;&lt;b&gt;Foldover&lt;/b&gt; - A non-smooth wavewrapping alternative.&lt;br&gt;This leaves the audio values untouched relative to neighboring values,&lt;br&gt;except at the borders where the waveshape sharply changes directions, generating harsh distortion.&lt;br&gt;&lt;b&gt;Full-wave Rectify&lt;/b&gt; - Flips the bottom half of the waveform to the top half.&lt;br&gt;The timbre of this commonly sounds similar to shifting the audio upward by one octave.&lt;br&gt;Unlike all the previous distortion types, this one is asymmetrical by default, meaning it will generate even-multiple harmonics.&lt;br&gt;&lt;b&gt;Smooth Rectify&lt;/b&gt; - An alternative to Full-wave Rectify which has a smooth corner.&lt;br&gt;&lt;b&gt;Half-wave Rectify&lt;/b&gt; - An alternative to Full-wave Rectify which clips all negative audio samples instead of reflecting them upward.&lt;br&gt;&lt;b&gt;Bitcrush&lt;/b&gt; - Bit depth reduction. This distortion type is special-cased to have the Drive change its shape instead of its input amplitude.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Slew:&lt;/h3&gt;This section controls the slew rate limit, the speed at which the incoming waveform&apos;s values can change.&lt;br&gt;&lt;b&gt;Up&lt;/b&gt; and &lt;b&gt;Down&lt;/b&gt; control the slew rate limit for upward and downward movement, respectively.&lt;br&gt;The &lt;b&gt;Slew Link&lt;/b&gt; button locks the Slew Up and Slew Down parameters to the same value, for convenience.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Dynamics:&lt;/h3&gt;This section uses an envelope follower to track the volume of the incoming audio signal.&lt;br&gt;&lt;b&gt;Amount&lt;/b&gt; - Restores the dynamic range lost from the distortion and slew rate limiting by matching the output volume to the input volume.&lt;br&gt;&lt;b&gt;Slew&lt;/b&gt; - Dynamically changes the slew rate, depending on the input volume.&lt;br&gt;&lt;b&gt;Attack&lt;/b&gt; - How quickly the envelope follower responds to increases in volume (e.g. transients).&lt;br&gt;&lt;b&gt;Release&lt;/b&gt; - How quickly the envelope follower responds to decreases in volume.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Shape:&lt;/h3&gt;This section allows further sculpting of the distortion shape beyond what the distortion types can achieve on their own.&lt;br&gt;&lt;b&gt;Warp&lt;/b&gt; - Causes input values smaller than this value to be unimpacted by the waveshaping.&lt;br&gt;The distortion shape is properly scaled and shifted to ensure it remains perfectly clean and continuous.&lt;br&gt;&lt;b&gt;Crush&lt;/b&gt; - Increases the volume of audio below the Warp value.&lt;br&gt;This adds a sharp corner to the waveshaping function, resulting in much more aggressive distortion.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Miscellaneous:&lt;/h3&gt;&lt;b&gt;Mix&lt;/b&gt; - Blends between the wet and dry signals for the current band.&lt;br&gt;Since both the wet and dry signal are after the crossover filter and have oversampling applied,&lt;br&gt;this parameter is entirely immune to phase issues caused by blending signals.&lt;br&gt;&lt;b&gt;Bias&lt;/b&gt; - Adds DC offset to the input signal before the distortion, causing the waveshaping to be asymmetrical.&lt;br&gt;This allows every distortion type to generate even-multiple harmonics, including the symmetrical types which usually only generate odd-multiple harmonics.&lt;br&gt;&lt;b&gt;DC Remover&lt;/b&gt; - Removes DC offset (0 Hz audio) from the output signal. You&apos;ll almost always want to leave this enabled.&lt;br&gt;&lt;b&gt;Multiband&lt;/b&gt; - Splits the signal into two frequency bands. If disabled, the top band&apos;s parameters are applied to the entire audio signal.&lt;br&gt;&lt;b&gt;Split&lt;/b&gt; - The crossover frequency at which the Multiband mode splits the signal into two bands.&lt;br&gt;&lt;br&gt;&lt;h3&gt;Oversampling:&lt;/h3&gt;An audio signal is only capable of storing frequencies below Nyquist, which is half of the sample rate.&lt;br&gt;If any form of distortion generates new frequencies that are above this Nyquist frequency, they will be reflected (aliased) back downward.&lt;br&gt;For example, if the distortion generates a harmonic that is 5000 Hz above Nyquist, that frequency will be aliased down to 5000 Hz below Nyquist.&lt;br&gt;This aliasing is inharmonic, oftentimes sounds unpleasant, and can even contribute to auditory masking within the song.&lt;br&gt;&lt;br&gt;Oversampling helps to resolve this issue by temporarily increasing the sample rate of the signal,&lt;br&gt;so significantly higher frequencies can be supported before they start aliasing back into the audible range.&lt;br&gt;Those higher frequencies are then filtered out before decreasing the sample rate back to its original value so they don&apos;t alias.&lt;br&gt;&lt;br&gt;This plugin supports up to five stages of oversampling.&lt;br&gt;Each stage provides an extra 2 octaves of headroom before frequencies alias far enough to become audible.&lt;br&gt;The number on the button is how much the sample rate is increased by. THE PLUGIN&apos;S CPU USAGE WILL BE INCREASED BY APPROXIMATELY THE SAME AMOUNT.&lt;br&gt;Even just 2x oversampling can make a massive difference and is oftentimes all you need, but up to 32x oversampling is supported.&lt;br&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SlicerTView</name>
+    <message>
+        <source>Slice snap</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set slice snapping for detection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sync sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable BPM sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear all slices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original sample BPM</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Threshold used for slicing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fade Out per note in milliseconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy midi pattern to clipboard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open sample selector</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset slices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Threshold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Fade Out</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Midi</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BPM</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Snap</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SlicerTWaveform</name>
+    <message>
+        <source>Click to load sample</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SongEditor</name>
+    <message>
+        <source>Could not open file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not open file %1. You probably have no permissions to read this file.
+ Please make sure to have at least read permissions to the file and try again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Operation denied</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A bundle folder with that name already exists on the selected path. Can&apos;t overwrite a project bundle. Please select a different name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t create bundle folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Couldn&apos;t create resources folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Failed to copy resources.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not write file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not open %1 for writing. You probably are not permitted to write to this file. Please make sure you have write-access to the file and try again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>An unknown error has occurred and the file could not be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error in file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The file %1 seems to contain errors and therefore can&apos;t be loaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>template</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>project</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Version difference</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This %1 was created with LMMS %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TEMPO</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tempo in BPM</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Master volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Global transposition</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>1/%1 Bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 Bars</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Value: %1%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Value: %1 keys</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SongEditorWindow</name>
+    <message>
+        <source>Song-Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Play song (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record samples from Audio-device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Record samples from Audio-device while playing song or pattern track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop song (Space)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Track actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add pattern-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add sample-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add automation-track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Knife mode (split clips)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Edit mode (select and move)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Timeline controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bar insert controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Insert bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove bar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Snap controls</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clip snapping size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Toggle proportional snap on/off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Base snapping size</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::StepRecorderWidget</name>
+    <message>
+        <source>Hint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move recording cursor using &lt;Left/Right&gt; arrows</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::StereoEnhancerControlDialog</name>
+    <message>
+        <source>WIDTH</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::StereoMatrixControlDialog</name>
+    <message>
+        <source>Left to Left Vol:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left to Right Vol:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right to Left Vol:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right to Right Vol:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::SubWindow</name>
+    <message>
+        <source>Close</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Maximize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Restore</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Detach</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TapTempoView</name>
+    <message>
+        <source>Tap to begin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display in high precision</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Precision</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute metronome</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BPM in milliseconds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>0 ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Frequency of BPM</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>0.0000 Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset counter and sidebar information</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sync with project tempo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 Hz</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TemplatesMenu</name>
+    <message>
+        <source>New from template</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TempoSyncBarModelEditor</name>
+    <message>
+        <source>Tempo Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set linear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set logarithmic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Eight beats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Half note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quarter note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>8th note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>16th note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>32nd note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Eight Beats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Whole Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Half Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Quarter Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 8th Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 16th Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 32nd Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TempoSyncKnob</name>
+    <message>
+        <source>Tempo Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set linear</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set logarithmic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No Sync</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Eight beats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Whole note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Half note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Quarter note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>8th note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>16th note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>32nd note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Custom </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Eight Beats</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Whole Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Half Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to Quarter Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 8th Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 16th Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synced to 32nd Note</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TimeDisplayWidget</name>
+    <message>
+        <source>Time units</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>SEC</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>MSEC</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BAR</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BEAT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TICK</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TimeLineWidget</name>
+    <message>
+        <source>Auto scrolling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stepped auto scrolling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Continuous auto scrolling</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Auto scrolling disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>After stopping go back to beginning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>After stopping go back to position at which playing was started</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>After stopping keep position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Press &lt;%1&gt; to disable magnetic loop points.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set loop begin here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Set loop end here</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loop edit mode (hold shift)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dual-button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grab closest</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Handles</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TrackContentWidget</name>
+    <message>
+        <source>Paste</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TrackOperationsWidget</name>
+    <message>
+        <source>Press &lt;%1&gt; while clicking on move-grip to begin a new drag&apos;n&apos;drop action.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Solo</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>After removing a track, it can not be recovered. Are you sure you want to remove track &quot;%1&quot;?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Confirm removal</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Don&apos;t ask again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clone this track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove this track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear this track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Channel %1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Assign to new Mixer Channel</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Turn all recording on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Turn all recording off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Track color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick random</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset clip colors</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::TripleOscillatorView</name>
+    <message>
+        <source>Modulate phase of oscillator 1 by oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate amplitude of oscillator 1 by oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix output of oscillators 1 &amp; 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synchronize oscillator 1 with oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate frequency of oscillator 1 by oscillator 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate phase of oscillator 2 by oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate amplitude of oscillator 2 by oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix output of oscillators 2 &amp; 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Synchronize oscillator 2 with oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate frequency of oscillator 2 by oscillator 3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 coarse detuning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>semitones</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 fine detuning left:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>cents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 fine detuning right:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 phase-offset:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>degrees</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Osc %1 stereo phase-detuning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog-like saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exponential wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User-defined wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use alias-free wavetable oscillators.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VecControlsDialog</name>
+    <message>
+        <source>Log. scale</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Display amplitude on logarithmic scale to better see small values.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Render with lines.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VectorView</name>
+    <message>
+        <source>Exec avg.: %1 ms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom: %1 %</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VersionedSaveDialog</name>
+    <message>
+        <source>Increment version number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrement version number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> already exists. Do you want to replace it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VestigeInstrumentView</name>
+    <message>
+        <source>Open VST plugin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Control VST plugin from LMMS host</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open VST plugin preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Previous (-)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Next (+)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show/hide GUI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Turn off all notes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>VST2 files (*.dll)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All VST files (*.dll *.so)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Windows VST2 files (*.dll)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LinuxVST files (*.so)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No VST plugin loaded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>by </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - VST plugin control</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VibedView</name>
+    <message>
+        <source>Enable waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Normalize waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User-defined wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String volume:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String stiffness:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pick position:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pickup position:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String detune:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String fuzziness:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String length:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Impulse Editor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Impulse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enable/disable string</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Octave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>String</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VolumeKnob</name>
+    <message>
+        <source>Set value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Please enter a new value between %1 dBFS and %2 dBFS:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::VstEffectControlDialog</name>
+    <message>
+        <source>Show/hide</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Control VST plugin from LMMS host</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open VST plugin preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Previous (-)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Next (+)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Effect by: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;br /&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::WatsynView</name>
+    <message>
+        <source>Volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Panning</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Freq. multiplier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Left detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> cents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Right detune</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A-B Mix</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix envelope amount</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix envelope attack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix envelope hold</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix envelope decay</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Crosstalk</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix output of A2 to A1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate amplitude of A1 by output of A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ring modulate A1 and A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate phase of A1 by output of A2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mix output of B2 to B1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate amplitude of B1 by output of B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ring modulate B1 and B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Modulate phase of B1 by output of B2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draw your own waveform here by dragging your mouse on this graph.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load waveform</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Load a waveform from a sample file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shift phase by -15 degrees</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Phase right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shift phase by +15 degrees</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Normalize</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Invert</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::WaveShaperControlDialog</name>
+    <message>
+        <source>INPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Input gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OUTPUT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reset wavegraph</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smooth wavegraph</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Increase wavegraph amplitude by 1 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Decrease wavegraph amplitude by 1 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clip input</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clip input signal to 0 dB</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::XpressiveView</name>
+    <message>
+        <source>Draw your own waveform here by dragging your mouse on this graph.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator W1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator W2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select oscillator W3</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select output O1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select output O2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open help window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sine wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Moog-saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Exponential wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Saw wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>User-defined wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Triangle wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Square wave</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>White noise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>WaveInterpolate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>ExpressionValid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General purpose 1:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General purpose 2:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>General purpose 3:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>O1 panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>O2 panning:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Release transition:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Smoothness</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>lmms::gui::ZynAddSubFxView</name>
+    <message>
+        <source>PORT</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Portamento:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FREQ</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RES</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter resonance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bandwidth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FM GAIN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>FM gain:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RES CF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance center frequency:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>RES BW</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Resonance bandwidth:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Forward MIDI control changes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show GUI</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+</TS>

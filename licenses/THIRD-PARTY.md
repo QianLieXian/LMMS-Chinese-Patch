@@ -1,0 +1,5 @@
+# 第三方组件
+
+- 本补丁的 LMMS 翻译源以 [LMMS 上游简中词条](https://github.com/LMMS/lmms/blob/dc2b71ed99efc3701fb1330cd3b5d709132a0466/data/locale/zh_CN.ts)为基础。英语目录与扫描基准也来自 [LMMS 对应提交](https://github.com/LMMS/lmms/tree/dc2b71ed99efc3701fb1330cd3b5d709132a0466)，适用 GPL-2.0-or-later。
+- `qtbase_zh_CN.ts` 来自 [Qt 6.8.3 qttranslations](https://github.com/qt/qttranslations/tree/v6.8.3)。该模块的许可见 [上游许可证目录](https://github.com/qt/qttranslations/tree/v6.8.3/LICENSES)。
+- Windows x64 版 `lupdate`、`lrelease` 与 Qt 动态库来自 [Qt for Python 6.8.3 Windows x64 Essentials](https://pypi.org/project/PySide6-Essentials/6.8.3/#files)。Qt 工具的源代码见 [qttools 6.8.3](https://download.qt.io/archive/qt/6.8/6.8.3/submodules/qttools-everywhere-src-6.8.3.tar.xz)，链接的 Qt 库源代码见 [qtbase 6.8.3](https://download.qt.io/archive/qt/6.8/6.8.3/submodules/qtbase-everywhere-src-6.8.3.tar.xz) 与 [qtdeclarative 6.8.3](https://download.qt.io/archive/qt/6.8/6.8.3/submodules/qtdeclarative-everywhere-src-6.8.3.tar.xz)。相应的 LGPL-3.0、GPL-3.0 和 Qt GPL 例外文本在本目录。Qt DLL 单独提供，可以用同 ABI 的 Qt 库替换。

@@ -1,0 +1,25 @@
+name: 汉化反馈
+description: 反馈新版漏译、界面错译或安装问题
+title: "[汉化] "
+body:
+  - type: input
+    id: lmms-version
+    attributes:
+      label: LMMS 版本和提交号
+      placeholder: "示例 1.3.0-alpha.2.62+dc2b71e"
+    validations:
+      required: true
+  - type: input
+    id: patch-version
+    attributes:
+      label: 汉化补丁版本
+      placeholder: "示例 v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 问题和复现步骤
+      description: 请注明界面位置，漏译可附统计结果和未翻译 TS，错译可附英文与建议译文。
+    validations:
+      required: true
